@@ -1,1 +1,3 @@
-Currently, due to problems with the 1.19 MC, it is a bit difficult for the first version of MC players to experience this module.
+"Due to some issues with the current
+1.19.4 support, using this mod on much older
+versions of Minecraft may be difficult."
