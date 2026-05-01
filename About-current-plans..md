@@ -1,7 +1,3 @@
-"Due to some issues with the current
+One of the better things is that this mod is now in a thriving stage
 
-1.19.4 support, using this mod on much older
-
-versions of Minecraft may be difficult."
-
-You ask me what I'm doing, and of course I'm porting and testing.
+It is only a matter of time before this mod is ported to a higher version
